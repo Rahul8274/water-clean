@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Water & Sanitation</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<style>
+body { font-family: 'Segoe UI', sans-serif; }
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  background-size: cover;
+  animation: slideBg 15s infinite;
+}
+@keyframes slideBg {
+  0% { background-image: url('https://images.unsplash.com/photo-1502303756780-06e97a8b7f63'); }
+  33% { background-image: url('https://images.unsplash.com/photo-1528825871115-3581a5387919'); }
+  66% { background-image: url('https://images.unsplash.com/photo-1497436072909-60f360e1d4b1'); }
+  100% { background-image: url('https://images.unsplash.com/photo-1502303756780-06e97a8b7f63'); }
+}
+.card:hover { transform: scale(1.05); transition: 0.3s; }
+#services {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b');
+  background-size: cover;
+  color: white;
+}
+footer { background: #0d6efd; color: white; padding: 20px; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+<a class="navbar-brand" href="#home">Clean Water</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Account</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#login">Login</a></li>
+<li><a class="dropdown-item" href="#register">Register</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section id="home" class="hero">
+<div class="animate__animated animate__fadeInDown">
+<h1 class="display-4">Clean Water & Sanitation</h1>
+<p class="lead">Ensure access to safe water for all</p>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="container py-5 text-center">
+  <h2 class="mb-4">About Us</h2>
+
+  <p class="lead">
+    Ensuring clean water and sanitation for a healthier future.
+  </p>
+
+  <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc" 
+       class="img-fluid rounded shadow mb-4" 
+       style="max-height:400px; object-fit:cover;">
+
+  <div class="text-start mx-auto" style="max-width:800px;">
+    <p>
+      Clean Water & Sanitation initiative ka main goal hai duniya bhar me logon ko 
+      <strong>safe drinking water aur proper sanitation facilities</strong> provide karna. 
+      Aaj bhi millions log clean water se vanchit hain aur basic hygiene facilities nahi mil paati, 
+      jis se health problems aur diseases badh jaati hain.
+    </p>
+
+    <ul>
+      <li>Gramin aur underdeveloped areas me clean water supply provide karna</li>
+      <li>Sanitation systems jaise toilets aur hygiene infrastructure develop karna</li>
+      <li>Logon ko hygiene aur clean water ke importance ke bare me educate karna</li>
+    </ul>
+
+    <p>
+      Hum sustainable solutions par kaam karte hain jisse long-term impact ho aur 
+      communities self-dependent ban sakein. Hamara vision hai ek aisi duniya banana 
+      jahan har insaan ko clean water aur safe sanitation facilities mil sake
+
+<section id="services" class="container py-5">
+<h2 class="text-center mb-4">Our Services</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="card p-3"><h4>Water Supply</h4></div></div>
+<div class="col-md-4"><div class="card p-3"><h4>Sanitation</h4></div></div>
+<div class="col-md-4"><div class="card p-3"><h4>Awareness</h4></div></div>
+</div>
+</section>
+
+<section id="gallery" class="container py-5">
+<h2 class="text-center mb-4">Gallery</h2>
+<div class="row g-3">
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1528825871115-3581a5387919" class="img-fluid rounded"></div>
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b" class="img-fluid rounded"></div>
+<div class="col-md-4"><img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479" class="img-fluid rounded"></div>
+</div>
+</section>
+
+<section id="team" class="container py-5 text-center">
+<h2>Our Team</h2>
+<div class="row g-4">
+<div class="col-md-4"><img src="https://randomuser.me/api/portraits/men/11.jpg" class="img-fluid rounded-circle mb-2"><h5>Ravi</h5></div>
+<div class="col-md-4"><img src="https://randomuser.me/api/portraits/women/12.jpg" class="img-fluid rounded-circle mb-2"><h5>Pooja</h5></div>
+<div class="col-md-4"><img src="https://randomuser.me/api/portraits/men/13.jpg" class="img-fluid rounded-circle mb-2"><h5>Arjun</h5></div>
+</div>
+</section>
+
+<section id="login" class="container py-5 text-center">
+<h2>Login</h2>
+<input class="form-control w-25 mx-auto my-2" placeholder="Email">
+<input class="form-control w-25 mx-auto my-2" placeholder="Password">
+<button class="btn btn-primary">Login</button>
+</section>
+
+<section id="register" class="container py-5 text-center">
+<h2>Register</h2>
+<input class="form-control w-25 mx-auto my-2" placeholder="Name">
+<input class="form-control w-25 mx-auto my-2" placeholder="Email">
+<input class="form-control w-25 mx-auto my-2" placeholder="Password">
+<button class="btn btn-success">Register</button>
+</section>
+
+<section id="contact" class="container py-5 text-center">
+<h2>Contact</h2>
+<input class="form-control w-50 mx-auto my-2" placeholder="Name">
+<input class="form-control w-50 mx-auto my-2" placeholder="Email">
+<textarea class="form-control w-50 mx-auto my-2"></textarea>
+<button class="btn btn-primary">Send</button>
+</section>
+
+<footer class="text-center">
+<p>&copy; 2026 Clean Water Initiative</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
